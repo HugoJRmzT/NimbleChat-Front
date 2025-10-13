@@ -1,0 +1,23 @@
+
+[
+  { "id": 1, "sender": "user", "text": "Había una vez un reino muy lejano..." },
+  { "id": 2, "sender": "bot", "text": "En aquel reino vivía un valiente caballero..." },
+  { "id": 3, "sender": "user", "text": "El caballero tenía un caballo blanco y rápido." },
+  { "id": 4, "sender": "bot", "text": "Cada día salía a explorar los bosques cercanos, buscando aventuras." },
+  { "id": 5, "sender": "user", "text": "Un día encontró un dragón durmiendo en la cueva." },
+  { "id": 6, "sender": "bot", "text": "El dragón despertó y lanzó un rugido que hizo temblar todo el valle." },
+  { "id": 7, "sender": "user", "text": "El caballero no se asustó y sacó su espada brillante." },
+  { "id": 8, "sender": "bot", "text": "El dragón, sorprendido, decidió no atacar y les ofreció un trato." },
+  { "id": 9, "sender": "user", "text": "Aceptaron el trato y se hicieron amigos." },
+  { "id": 10, "sender": "bot", "text": "Juntos protegieron el reino y vivieron muchas aventuras." },
+  { "id": 11, "sender": "user", "text": "Cada noche contaban historias al lado de la hoguera, compartiendo risas." },
+  { "id": 12, "sender": "bot", "text": "El reino prosperó y todos celebraban la valentía del caballero y la sabiduría del dragón." },
+  { "id": 13, "sender": "user", "text": "Con el tiempo, el caballero se convirtió en leyenda." },
+  { "id": 14, "sender": "bot", "text": "Y el dragón se convirtió en guardián del reino, siempre vigilante desde lo alto de la montaña." },
+  { "id": 15, "sender": "user", "text": "Los cuentos se contaban de generación en generación, inspirando a nuevos héroes." },
+  { "id": 16, "sender": "bot", "text": "La amistad entre el caballero y el dragón fue recordada como un ejemplo de coraje y confianza." },
+  { "id": 17, "sender": "user", "text": "Así, el reino se llenó de paz y aventuras maravillosas." },
+  { "id": 18, "sender": "bot", "text": "Y cada niño soñaba con viajar y conocer a criaturas fantásticas." },
+  { "id": 19, "sender": "user", "text": "La leyenda del caballero y el dragón se convirtió en un símbolo eterno de esperanza." },
+  { "id": 20, "sender": "bot", "text": "Fin del cuento, pero la inspiración quedó para siempre en el corazón de todos." }
+]
